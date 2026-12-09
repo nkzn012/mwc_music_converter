@@ -49,6 +49,7 @@ class Converter:
                 ]
 
                 print(f"[CNV]Конвертация: {filename} --> {output_filename}")
+                subprocess.run(command, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
             print(f"[CNV]Готово. Сконвертировано было {len(files)} треков.")
             return 0
 
