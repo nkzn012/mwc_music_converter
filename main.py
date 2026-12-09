@@ -21,7 +21,9 @@ while True:
     match choice:
         case "1":
             print("\n\n\n..")
-            a.start()
+            b = a.start()
+            if b == 1:
+                print("Добавьте музыку в input_music!")
             input("Нажмите на enter чтобы продолжить...")
         case "2":
             print("\n\n\n..")
