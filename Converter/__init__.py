@@ -8,7 +8,7 @@ class Converter:
     def __init__(
         self,
         input_:str = "input_music",
-        output_:str = "output_ogg",
+        output_:str = "output_music",
         name:str = "track",
         enable_index:bool = True
         ):
