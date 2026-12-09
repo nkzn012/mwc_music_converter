@@ -4,12 +4,12 @@ import os
 a = Converter.Converter()
 
 menu = (
-    "\n\n\n===============\n",
-    "MWC MUSIC CONV\n",
-    "===============\n"
+    "\n\n\n===============",
+    "MWC MUSIC CONV",
+    "==============="
     "\n\n",
-    "1. Start\n",
-    "2. Change output path\n\n",
+    "1. Start",
+    "2. Change output path\n",
     "3. Exit"
 )
 
