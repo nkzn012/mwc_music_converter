@@ -44,7 +44,7 @@ class Converter:
                     "-c:a", "libvorbis",
                     "-ar", "44100",
                     "-ac", "2",
-                    "-q:a", "5",
+                    "-q:a", "7",
                     output_path
                 ]
 

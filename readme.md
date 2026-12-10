@@ -1,31 +1,41 @@
 # MWC MUSIC CONVERTER
-**Программа для конвертации своей музыки под игру My Winter Car/My summer Car.**
-Обязателен python и ffmpeg (Инструкции будут ниже).
-## Quick start
-Нам сперва понадобится **Python 3.11** и выше. Потом уже **ffmpeg**.
+![GitHub License](https://img.shields.io/github/license/nkzn012/mwc_music_converter)
+![Static Badge](https://img.shields.io/badge/Python-%3E%3D3.11-blue)
+![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/nkzn012/mwc_music_converter/total)
+![GitHub Release](https://img.shields.io/github/v/release/nkzn012/mwc_music_converter)
 
-### Windows:
-python:
+**Программа для конвертации своей музыки под игру My Winter Car/My summer Car.** Обычно нужно для добавления музыки в радио игры или в CD. Преимущество скрипта в том, что он конвертирует музыку многих типов в .ogg и сразу переминовывает как нужно. Достаточно будет после конвертации просто закинуть музыку в radio/cd1/cd2/cd3 и можно играть.
+## Быстрый старт
+Вам нужно будет поставить **Python** и **ffmpeg**. На винде будем все ставить через winget, а на лиуксе каждый под свой системный пакетный менеджер.
+### **Windows:**
+```cmd
+winget install -e --id Gyan.FFmpeg
+```
+```cmd
+winget install -e --id Python.Python.3.13
+```
+### **Arch linux / Manjaro:**
+```bash
+sudo pacman -S ffmpeg
+```
+```bash
+sudo pacman -S python
+```
+### **Ubuntu / Debian / Linux Mint:**
+```bash
+sudo apt update && sudo apt install ffmpeg
+```
+```bash
+sudo apt update && sudo apt install python3
+```
+### **Fedora:**
+```bash
+sudo dnf install ffmpeg-free
+```
+```bash
+sudo dnf install python3
+```
+## Как использовать
+Все **очень** просто. Вам нужно положить всю песню, которую нужно конвертировать в .ogg в папку **input_music**. Потом ввести цифру **1 (Start)** чтобы запустить процесс конвертации. Время конвертации зависит от вычислительной мощности вашего ПК и от кол-во треков, находящийся в **input_music**.
 
-<code>winget install Python.Python.3.12</code>
-
-ffmpeg:
-
-<code>winget install Gyan.FFmpeg</code>
-
-### Linux:
-
-python:
-Обычно **Python** уже есть на линуксе, но все же, если его не окозалось, то
-
-Arch: <code>sudo pacman -S python3</code>
-
-ffmpeg:
-
-Arch: <code>sudo pacman -S ffmpeg</code>
-
-## Под свои дистрибутивы ишите сами.
-Мне лень искать вам команду под **КАЖДУЮ** ос. Да и темболее это приватный репозиторий. Но если прям сильно хочется, то пишите:
-
-### ТГ: **@den109_5**
-### ДС: **_den109_5\_**
+Все тесты проводились **ИСКЛЮЧИТЕЛЬНО на Windows**. Если что-то не будет работать на линуксе, буду значит чинить.
