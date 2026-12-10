@@ -1,8 +1,8 @@
 # MWC MUSIC CONVERTER
-![GitHub License](https://img.shields.io/github/license/nkzn012/mwc_music_converter)
+![GitHub License](https://img.shields.io/github/license/nkzn012/mwc_music_converter?v=1)
 ![Static Badge](https://img.shields.io/badge/Python-%3E%3D3.11-blue)
-![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/nkzn012/mwc_music_converter/total)
-![GitHub Release](https://img.shields.io/github/v/release/nkzn012/mwc_music_converter)
+![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/nkzn012/mwc_music_converter/total?v=1)
+![GitHub Release](https://img.shields.io/github/v/release/nkzn012/mwc_music_converter?include_prereleases)
 
 **Программа для конвертации своей музыки под игру My Winter Car/My summer Car.** Обычно нужно для добавления музыки в радио игры или в CD. Преимущество скрипта в том, что он конвертирует музыку многих типов в .ogg и сразу переименовывает как нужно. Достаточно будет после конвертации просто закинуть музыку в radio/cd1/cd2/cd3 и можно играть.
 ## Быстрый старт
@@ -12,7 +12,7 @@
 winget install -e --id Gyan.FFmpeg
 ```
 ```cmd
-winget install -e --id Python.Python.3.13
+winget install -e --id Python.Python.3.14
 ```
 ### **Arch linux / Manjaro:**
 ```bash
