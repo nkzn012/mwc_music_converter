@@ -55,5 +55,10 @@ class Converter:
                 subprocess.run(command, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
             print(f"[CNV]Готово. Сконвертировано было {len(files)} треков.")
             return 0
+    
+    def check_index(self):
+        return self._enable_index
+    def check_name(self):
+        return self._name
 
 
