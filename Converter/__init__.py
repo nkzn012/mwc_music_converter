@@ -15,7 +15,7 @@ class Converter:
             self._input = input_
             self._output = output_
             self._name = name
-            self._enable_index = enable_index
+            self._enable_index:bool = enable_index
 
             self._SUPPORTED_FORMATS = (".mp3", ".wav", ".flac", ".m4a", ".aac")
 
