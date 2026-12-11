@@ -34,7 +34,10 @@ class Converter:
             for index, filename in enumerate(files, start=1):
 
                 input_path = os.path.join(self._input, filename)
-                output_filename = f"{self._name}{index}.ogg"
+                if self._enable_index:
+                    output_filename = f"{self._name}{index}.ogg"
+                else:
+                    output_filename = f"{self._name}.ogg"
                 output_path = os.path.join(self._output, output_filename)
 
                 command = [
