@@ -67,4 +67,5 @@ class Lang:
                 if self.lang == "ru":
                     error_text = "Добавьте музыку в input_music!"
                     return error_text
-                
+                ### Доделать под en
+            ### доделать под остальной текст
