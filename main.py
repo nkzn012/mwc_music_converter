@@ -14,8 +14,9 @@ while True:
     "\n\n",
     "1. Start",
     f"2. Numbering ({IsNumbering()})",
-    "3. Change output path\n",
-    "0. Exit"
+    "3. Change output path",
+    f"4. Rename output files ({a.check_name()})",
+    "\n0. Exit"
 )
 
     for item in menu:
@@ -43,3 +44,10 @@ while True:
             input("Нажмите на enter чтобы продолжить...")
         case "0":
             quit()
+        case "4":
+            print("\n\n\n..")
+            i = input("Введите новое название\n-=> ")
+            if not i:
+                continue
+            a._name = i
+            input("Нажмите на enter чтобы продолжить...")
