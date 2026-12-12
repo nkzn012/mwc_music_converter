@@ -1,7 +1,7 @@
 import Converter
 import os
 
-a = Converter.Converter(enable_index=False)
+a = Converter.Converter()
 
 def IsNumbering():
     return "On" if a.check_index() else "Off"
