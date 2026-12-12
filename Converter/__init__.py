@@ -49,9 +49,9 @@ class Converter:
                     output_path
                 ]
 
-                print(f"[CNV]Конвертация: {filename} --> {output_filename}")
+                print(f"[CNV]Convert...: {filename} --> {output_filename}")
                 subprocess.run(command, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-            print(f"[CNV]Готово. Сконвертировано было {len(files)} треков.")
+            print(f"[CNV]Done. {len(files)} tracks.")
             return 0
     
     def check_index(self):

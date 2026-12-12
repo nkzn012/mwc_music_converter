@@ -44,7 +44,7 @@ class Lang:
                         f"2. Нумерация ({IsNumbering()})",
                         "3. Сменить путь выходных файлов",
                         f"4. Сменить название выходных файлов ({conv.check_name()})",
-                        f"5. Change language"
+                        f"\n5. Change language",
                         "\n0. Выйти"
                     )
                     return menu_ru
@@ -58,7 +58,7 @@ class Lang:
                         f"2. Numbering ({IsNumbering()})",
                         "3. Change output path",
                         f"4. Rename output files ({conv.check_name()})",
-                        f"5. Поменять язык"
+                        f"\n5. Поменять язык",
                         "\n0. Exit"
                     )
                     return menu
@@ -67,5 +67,23 @@ class Lang:
                 if self.lang == "ru":
                     error_text = "Добавьте музыку в input_music!"
                     return error_text
-                ### Доделать под en
-            ### доделать под остальной текст
+                elif self.lang == "en":
+                    error_text = "Add music to input_music!"
+                    return error_text
+            case "next":
+                if self.lang == "ru":
+                    return "Нажмите на enter чтобы продолжить..."
+                elif self.lang == "en":
+                    return "Press Enter to continue..."
+            case "case3":
+                if self.lang == "ru":
+                    return "Введите папку или путь (пример: output_music)\n-=> "
+                elif self.lang == "en":
+                    return "Enter a folder or path (example: output_music)\n-=> "
+            case "case4":
+                if self.lang == "ru":
+                    return "Введите новое название\n-=> "
+                if self.lang == "en":
+                    return "Enter a new name\n-=> "
+            case _:
+                return "Fatal error!!!"

@@ -17,8 +17,8 @@ while True:
             print("\n\n\n..")
             b = a.start()
             if b == 1:
-                print("Добавьте музыку в input_music!")
-            input("Нажмите на enter чтобы продолжить...")
+                print(language.get_text("case1_error"))
+            input(language.get_text("next"))
         case "2":
             if a._enable_index:
                 a._enable_index = False
@@ -26,20 +26,20 @@ while True:
                 a._enable_index = True
         case "3":
             print("\n\n\n..")
-            i = input("Введите папку или путь (пример: output_music)\n-=> ")
+            i = input(language.get_text())
             if not i:
                 continue
             a._output = i
-            input("Нажмите на enter чтобы продолжить...")
+            input(language.get_text("next"))
         case "0":
             quit()
         case "4":
             print("\n\n\n..")
-            i = input("Введите новое название\n-=> ")
+            i = input(language.get_text("case4"))
             if not i:
                 continue
             a._name = i
-            input("Нажмите на enter чтобы продолжить...")
+            input(language.get_text("next"))
         case "5":
             if language.lang == "en":
                 language.change("ru")
