@@ -26,7 +26,7 @@ while True:
                 a._enable_index = True
         case "3":
             print("\n\n\n..")
-            i = input(language.get_text())
+            i = input(language.get_text("case3"))
             if not i:
                 continue
             a._output = i
