@@ -63,5 +63,8 @@ class Lang:
                     )
                     return menu
             
-            case "case2_error":
-                pass
+            case "case1_error":
+                if self.lang == "ru":
+                    error_text = "Добавьте музыку в input_music!"
+                    return error_text
+                
