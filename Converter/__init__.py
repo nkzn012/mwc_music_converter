@@ -1,8 +1,6 @@
 import os
 import subprocess
 
-__all__ = ["Converter"]
-
 class Converter:
 
     def __init__(

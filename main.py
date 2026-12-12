@@ -1,25 +1,14 @@
 import Converter
 import os
 
-a = Converter.Converter()
+from Converter import lang
 
-def IsNumbering():
-    return "On" if a.check_index() else "Off"
+a = Converter.Converter()
+language = lang.Lang()
 
 while True:
-    menu = (
-    "\n\n\n===============",
-    "MWC MUSIC CONV",
-    "==============="
-    "\n\n",
-    "1. Start",
-    f"2. Numbering ({IsNumbering()})",
-    "3. Change output path",
-    f"4. Rename output files ({a.check_name()})",
-    "\n0. Exit"
-)
-
-    for item in menu:
+    text = language.get_text("menu", a)
+    for item in text:
         print(item)
     choice = input("\n-=> ")
 
@@ -51,3 +40,8 @@ while True:
                 continue
             a._name = i
             input("Нажмите на enter чтобы продолжить...")
+        case "5":
+            if language.lang == "en":
+                language.change("ru")
+            elif language.lang == "ru":
+                language.change("en")
